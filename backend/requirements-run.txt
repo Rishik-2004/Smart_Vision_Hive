@@ -1,0 +1,17 @@
+# Slim runtime install (no training/eval packages). Use: pip install -r backend/requirements-run.txt
+# For training/benchmarking use the full backend/requirements.txt instead.
+torch==2.5.1
+transformers==4.46.3
+numpy==1.26.4
+Pillow==11.0.0
+paddleocr==3.7.0
+paddlepaddle==3.3.1
+opencv-python>=4.8.0
+scipy>=1.10.0
+fastapi>=0.100.0
+uvicorn>=0.22.0
+requests>=2.28.0
+python-multipart>=0.0.7
+pyttsx3>=2.90
+gTTS>=2.5.0
+pytest>=7.0.0

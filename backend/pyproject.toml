@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smartvision"
+version = "1.0.0"
+description = "SmartVision assistive AI smart-glasses system"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+include = ["smartvision*"]
